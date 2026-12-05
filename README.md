@@ -7,7 +7,7 @@ This project explores multitask molecular toxicity prediction using the Tox21 da
 The objective is to predict multiple toxicity-related biological responses from molecular structures represented as numerical fingerprints.
 
 ## Technologies Used
-
+- VISUALISATION
 - Python
 - RDKit
 - DeepChem
