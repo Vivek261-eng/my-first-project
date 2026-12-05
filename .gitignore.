@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+
+# Dataset files
+*.csv
+*.csv.gz
+
+# System files
+.DS_Store
